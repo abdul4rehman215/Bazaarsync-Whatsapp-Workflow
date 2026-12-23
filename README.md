@@ -255,7 +255,7 @@ This isn't just code that should work — it's been run end to end, twice: once 
 
 <img src="docs/testing/real-whatsapp-flow/06-transactions-after-whatsapp-messages.png" alt="GET /transactions showing WhatsApp-originated records" width="600">
 
-Full test evidence — 5 manual API test screenshots plus 3 real-WhatsApp-flow screenshots, each with an explanation of what it proves: **[`docs/testing/TESTING.md`](docs/testing/TESTING.md)**.
+Full test evidence — 5 manual API test screenshots plus 3 real-WhatsApp-flow screenshots, each with an explanation of what it proves: **[`docs/testing/TESTING.md`](docs/testing/README.md)**.
 
 ---
 
